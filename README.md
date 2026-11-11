@@ -58,6 +58,12 @@ The tool:
 - k8s.io/client-go: Kubernetes Go client
 - k8s.io/api: Kubernetes API types
 
+## Acknowledging AI Use
+
+This software was written with assistance from the following AI models:
+
+- Claude (Anthropic)
+
 ## License
 
 Licensed under the Apache License, Version 2.0 (the "License");
